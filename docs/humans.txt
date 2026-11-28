@@ -11,7 +11,6 @@ The cooks, most of them Black, who worked these pits through the night for two
 centuries and whose names came off the signs.
 
 /* SITE */
-Stdlib Python, no dependencies, no build step, no tracking, no accounts.
 Standards: HTML, JSON-LD, llms.txt, Atom, OpenSearch, ODbL, CC BY.
 
 # — roster of sibling sites, generated from data/fleet.json —
