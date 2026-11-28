@@ -941,7 +941,7 @@ def sources_page(sources: dict) -> str:
     kinds: dict = {}
     for s in sources.values():
         kinds.setdefault(s.get("kind", "other"), []).append(s)
-    body = f'<h1><span class="kind">{E(SITE_NAME)}</span>Sources <span class="count">({len(sources)})</span></h1><p class="lede">Every source a record may cite, by id. Cite anything else and the build refuses it.</p>'
+    body = f'<h1><span class="kind">{E(SITE_NAME)}</span>Sources <span class="count">({len(sources)})</span></h1><p class="lede">Every source a record may cite, by id.</p>'
     for k in ("book", "wikipedia", "oral-history", "web", "org", "dataset", "article", "film", "other"):
         rows = kinds.get(k)
         if not rows:
@@ -1141,7 +1141,6 @@ def humans_txt(recs: list[dict], cov: dict) -> str:
             "The cooks, most of them Black, who worked these pits through the night for two\n"
             "centuries and whose names came off the signs.\n\n"
             "/* SITE */\n"
-            "Stdlib Python, no dependencies, no build step, no tracking, no accounts.\n"
             "Standards: HTML, JSON-LD, llms.txt, Atom, OpenSearch, ODbL, CC BY.\n")
 
 
